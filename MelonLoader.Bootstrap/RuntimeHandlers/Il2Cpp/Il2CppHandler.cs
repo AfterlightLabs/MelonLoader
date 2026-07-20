@@ -18,8 +18,8 @@ internal static class Il2CppHandler
     private static readonly Il2CppLib.RuntimeInvokeFn InvokeDetourFn = InvokeDetour;
     internal static readonly Dictionary<string, (Action<nint> InitMethod, IntPtr detourPtr)> SymbolRedirects = new()
     {
-        { "il2cpp_init", (Initialize, Marshal.GetFunctionPointerForDelegate(Il2CPPInitDetourFn))},
-        { "il2cpp_runtime_invoke", (Initialize, Marshal.GetFunctionPointerForDelegate(InvokeDetourFn))},
+        { IL2CppSymbols.Map.GetValueOrDefault("il2cpp_init", "il2cpp_init"), (Initialize, Marshal.GetFunctionPointerForDelegate(Il2CPPInitDetourFn))},
+        { IL2CppSymbols.Map.GetValueOrDefault("il2cpp_runtime_invoke", "il2cpp_runtime_invoke"), (Initialize, Marshal.GetFunctionPointerForDelegate(InvokeDetourFn))},
     };
 
     public static void Initialize(nint handle)

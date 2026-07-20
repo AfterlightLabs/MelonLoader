@@ -68,5 +68,6 @@
     <ItemGroup>
         <Compile Include="$(SolutionDir)/MelonLoader.Bootstrap/Logging/ColorARGB.cs" Link="Utils\ColorARGB.cs" />
         <Compile Include="$(SolutionDir)/MelonLoader.Bootstrap/SharedDelegates.cs" Link="BootstrapUtils/SharedDelegates.cs" />
+        <Compile Include="$(SolutionDir)/MelonLoader.Bootstrap/RuntimeHandlers/Il2Cpp/IL2CppSymbols.cs" Link="Utils\IL2CppSymbols.cs"/>
     </ItemGroup>
 </Project>

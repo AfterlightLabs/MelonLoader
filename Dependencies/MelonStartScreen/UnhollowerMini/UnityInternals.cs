@@ -623,75 +623,75 @@ namespace UnhollowerMini
 
 
         // IL2CPP Functions
-        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi)]
+        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi, EntryPoint = "i43xn1imclbsndo2k")]
         private static extern IntPtr il2cpp_domain_get();
 
-        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi)]
+        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi, EntryPoint = "i97at4y73t76d1z9gq4h")]
         private static extern IntPtr il2cpp_resolve_icall([MarshalAs(UnmanagedType.LPStr)] string name);
 
-        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi)]
+        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi, EntryPoint = "i05bipe97yparsisxxo")]
         private static extern uint il2cpp_array_length(IntPtr array);
-        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi)]
+        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi, EntryPoint = "i06m52k9t0q6s2bo")]
         private static extern IntPtr il2cpp_array_new(IntPtr elementTypeInfo, ulong length);
         
-        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi)]
+        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi, EntryPoint = "i09kxmk5vtts9fed4o7icbga6")]
         private static extern IntPtr il2cpp_assembly_get_image(IntPtr assembly);
-        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi)]
+        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi, EntryPoint = "i182lxbn0ap786shkgio0cbfpm71dyoe")]
         private static extern IntPtr il2cpp_class_get_field_from_name(IntPtr klass, [MarshalAs(UnmanagedType.LPStr)] string name);
-        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi)]
+        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi, EntryPoint = "i1ei59k57lpof2gwmbyltcqm")]
         private static extern IntPtr il2cpp_class_get_methods(IntPtr klass, ref IntPtr iter);
-        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi)]
+        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi, EntryPoint = "i1f40djkrj89gxdwu7exr")]
         private static extern IntPtr il2cpp_class_get_name(IntPtr klass);
-        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi)]
+        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi, EntryPoint = "i20sufh4b9vm3wr2ndwa2zsucr")]
         private static extern IntPtr il2cpp_class_get_namespace(IntPtr klass);
 
 
 
-        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi)]
+        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi, EntryPoint = "i26hv69uld8z0i3dik9nz")]
         public static extern IntPtr il2cpp_class_get_type(IntPtr klass);
 
 
-        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi)]
+        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi, EntryPoint = "i36d9t8k63arz4g52gixerl")]
         private static extern int il2cpp_class_value_size(IntPtr klass, ref uint align);
-        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi)]
+        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi, EntryPoint = "i44s2darqn8w9f5jyk6h8ycstrcv")]
         private static extern IntPtr* il2cpp_domain_get_assemblies(IntPtr domain, ref uint size);
-        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi)]
+        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi, EntryPoint = "i52yjht9v4h1iarpxbm1786")]
         private static extern void il2cpp_format_exception(IntPtr ex, void* message, int message_size);
-        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi)]
+        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi, EntryPoint = "i53xhtinzcllfvg0ajuw6j133")]
         private static extern void il2cpp_format_stack_trace(IntPtr ex, void* output, int output_size);
-        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi)]
+        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi, EntryPoint = "i489cr9wrlsm3604n305udq")]
         private static extern uint il2cpp_field_get_offset(IntPtr field);
-        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi)]
+        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi, EntryPoint = "i606n29n65av804mrjx")]
         private static extern uint il2cpp_gchandle_new(IntPtr obj, bool pinned);
-        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi)]
+        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi, EntryPoint = "i5fv3ja5qt9mozwry2crtxhds8")]
         private static extern IntPtr il2cpp_gchandle_get_target(uint gchandle);
-        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi)]
+        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi, EntryPoint = "i5evtfuozke2ih06sm4c")]
         private static extern void il2cpp_gchandle_free(uint gchandle);
-        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi)]
+        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi, EntryPoint = "i771912hxkvz97ow0ziey0omvql8r")]
         private static extern IntPtr il2cpp_method_get_return_type(IntPtr method);
-        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi)]
+        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi, EntryPoint = "i75fs8a73byavjruxsmnql91rchxc")]
         private static extern uint il2cpp_method_get_param_count(IntPtr method);
-        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi)]
+        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi, EntryPoint = "i749do3ud5q45tyg1xclniz")]
         private static extern IntPtr il2cpp_method_get_param(IntPtr method, uint index);
-        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi)]
+        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi, EntryPoint = "i72clo303jna26zzcx84um")]
         public static extern IntPtr il2cpp_method_get_name(IntPtr method);
-        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi)]
+        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi, EntryPoint = "i875ph69vmcyzz7iw")]
         private static extern IntPtr il2cpp_object_new(IntPtr klass);
-        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi)]
+        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi, EntryPoint = "i88lhfubbgxjiox3yg4")]
         private static extern IntPtr il2cpp_object_unbox(IntPtr obj);
-        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi)]
+        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi, EntryPoint = "ic8fhxm9op3gal7j")]
         private static extern IntPtr il2cpp_value_box(IntPtr klass, IntPtr data);
-        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi)]
+        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi, EntryPoint = "i99imza36sfnug0p5s8et")]
         private static extern unsafe IntPtr il2cpp_runtime_invoke(IntPtr method, IntPtr obj, void** param, ref IntPtr exc);
-        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi)]
+        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi, EntryPoint = "i98h256udc8zqvmd1sl09btff")]
         private static extern void il2cpp_runtime_class_init(IntPtr klass);
-        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi)]
+        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi, EntryPoint = "ib0ruior8y9xb35kd37tnev")]
         private static extern IntPtr il2cpp_string_new_utf16(char* text, int len);
-        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi)]
+        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi, EntryPoint = "ibex6zd82qs91fl9608k")]
         private static extern IntPtr il2cpp_type_get_name(IntPtr type);
-        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi)]
+        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi, EntryPoint = "i68sdwwvr0y498uytxmv1qslc")]
         private static extern IntPtr il2cpp_image_get_filename(IntPtr image);
-        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi)]
+        [DllImport("GameAssembly", CallingConvention = CallingConvention.Cdecl, CharSet = CharSet.Ansi, EntryPoint = "i0fofxelxnkki2b92hsa7w")]
         private static extern IntPtr il2cpp_class_from_name(IntPtr image, string namespaze, string name);
     }
 }

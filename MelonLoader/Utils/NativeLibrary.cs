@@ -1,3 +1,4 @@
+using MelonLoader.Bootstrap.RuntimeHandlers.Il2Cpp;
 using System;
 using System.IO;
 using System.Reflection;
@@ -47,6 +48,9 @@ namespace MelonLoader
             if (string.IsNullOrEmpty(name))
                 throw new ArgumentNullException(nameof(name));
 
+            if (IL2CppSymbols.Map.TryGetValue(name, out var mapped))
+                name = mapped;
+            
             IntPtr returnval = AgnosticGetProcAddress(nativeLib, name);
             if (returnval == IntPtr.Zero)
                 throw new Exception($"Unable to Find Native Library Export {name}!");
