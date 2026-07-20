@@ -207,8 +207,6 @@ publish/
 # in these scripts will be unencrypted
 PublishScripts/
 
-# NuGet Packages
-*.nupkg
 # NuGet Symbol Packages
 *.snupkg
 # Uncomment if necessary however generally it will be regenerated when needed

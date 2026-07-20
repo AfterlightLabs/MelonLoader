@@ -19,7 +19,7 @@ jobs:
         with:
           dotnet-version: 9.0.x
       - name: Restore Dependencies
-        run: dotnet restore
+        run: dotnet restore --configfile NuGet.Config
 
       - name: Build Debug for win-x64
         if: inputs.SKIP_DEBUG != true
